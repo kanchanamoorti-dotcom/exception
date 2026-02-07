@@ -1,0 +1,41 @@
+1. Write a program for List to store list of floating values and fetch all the values.
+package basicjava;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Listimpl {
+
+	public static void main(String[] args) {
+List<Float> al= new ArrayList<>();
+		al.add(2.4f);
+		al.add(3.6f);   
+		al.add(4.8f);
+		al.add(5.3f);
+		al.add(6.4f);
+		
+
+		for(Float element: al) {
+			System.out.println(element);
+		}
+		
+}}
+
+2. Write a sample program to handle exceptions.
+package basicjava;
+
+public class Except {
+
+	public static void main(String[] args) {
+try {
+			int[] numbers = {10, 20, 30};
+			System.out.println(numbers[5]);
+		}
+		catch (ArrayIndexOutOfBoundsException e) {
+			System.out.println("Array index not available ");
+		}
+	    finally {
+	    	System.out.println("From finally block");
+	    }
+	}	
+	}
